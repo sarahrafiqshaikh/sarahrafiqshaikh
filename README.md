@@ -3,6 +3,7 @@
 <img align="center" alt="Coding" width="600" src="https://cdn.dribbble.com/users/1668950/screenshots/3863114/media/eeae6cdd322d30ea58ef009393cb3e5e.gif">
 </p>
 <h1 align="center"> Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="40px">, I'm Sarah Rafiq Shaikh</h1>
+
 ## About Me
 
 🎓 Computer Science graduate from the University of Karachi, Pakistan.
